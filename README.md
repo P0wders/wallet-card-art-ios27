@@ -42,7 +42,7 @@ Tested on an **iPhone 15 with iOS 27.2.1**, from Windows 11 Home, in December 20
 - An iPhone on a version Facet supports (check the [Facet README](https://github.com/huami1314/Facet) for the current range).
 - A Windows PC and a USB cable for the iPhone.
 - An Apple ID. A free one works; see [step 7](#7-keep-facet-working-past-7-days-optional) for the 7-day limit.
-- The picture you want on the card. Facet crops it to **1536 × 969**, so a landscape image close to that size works best.
+- The picture you want on the card. Facet crops it to **1536 × 969**, so a landscape image close to that size works best. If you need one, ready-made card images are at <https://cardart.cc/explore>.
 
 ## 1. Install iTunes from Apple's website
 
